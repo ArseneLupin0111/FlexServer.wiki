@@ -1,3 +1,3 @@
-FlexServer by FlexTechnology · [Mã nguồn](https://github.com/ArseneLupin0111/FlexServer) · [Trang chủ Wiki](Home)
+FlexServer by FlexTechnology · [Source Code](https://github.com/ArseneLupin0111/FlexServer) · [Wiki Home](Home)
 
-Tài liệu đối chiếu mã nguồn ngày 12/10/2026. Không đăng credentials hoặc dữ liệu hạ tầng nhạy cảm lên Wiki/Issues công khai.
+Documentation checked against source on October 12, 2026. Do not post credentials or sensitive infrastructure data in public wiki pages or issues.
